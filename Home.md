@@ -1,3 +1,4 @@
+$('.markdown-body').css('font-size', 24);
 # segment tree
 ```cpp
 #pragma once
