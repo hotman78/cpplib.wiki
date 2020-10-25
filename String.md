@@ -191,7 +191,7 @@ struct online_Zalgo{
 ```
 
 # ローリングハッシュ
-```
+```cppp
 #pragma once
 #include<string>
 #include<vector>
